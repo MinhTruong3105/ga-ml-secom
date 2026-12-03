@@ -1,0 +1,34 @@
+{
+  "pipeline_version": "v2",
+  "dataset_sha256": "5a1ec1485372eb1acf05cbfa40595a53dd3b2449b8df9c63e15c1f3cfc6582ea",
+  "config_sha256": "abee47320132bc885b0ceadbd0061d2d3b564291cbb5554f9a978c7112053acc",
+  "started_mode": "smoke",
+  "seeds": [
+    42
+  ],
+  "output_files": [
+    "ablation_results.csv",
+    "baseline_outer_results.csv",
+    "best_chromosomes.csv",
+    "cache_event_history.csv",
+    "cache_summary.csv",
+    "chromosome_evaluations.csv",
+    "comparison_summary.csv",
+    "confusion_matrix_details.csv",
+    "continuous_gene_summary.csv",
+    "convergence_warning_summary.csv",
+    "feature_count_history.csv",
+    "ga_v1_compatible_results.csv",
+    "ga_v2a_results.csv",
+    "ga_v2b_results.csv",
+    "gene_metric_relationships.csv",
+    "generation_history.csv",
+    "performance_benchmark.csv",
+    "profiling_summary.csv",
+    "random_search_results.csv",
+    "runtime_summary.csv",
+    "split_metadata.csv",
+    "stage_runtime_details.csv",
+    "top_gene_frequency.csv"
+  ]
+}

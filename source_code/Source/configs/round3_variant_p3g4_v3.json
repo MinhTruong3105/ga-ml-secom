@@ -1,0 +1,10 @@
+{
+  "pipeline_version":"v3","cache_schema_version":5,"experiment_id":"v3-round3-variant-p3g4-20261029","round_id":"round3_mechanics_variant","parent_experiment_id":"v3-round3-control-p4g3-20261029","protocol_frozen":false,
+  "dataset_path":"data/processed/structurally_clean_data.csv","target_column":"label","excluded_columns":["sample_id","timestamp"],
+  "mode":"development","seeds":[42,43],"cv":{"outer_folds":1,"inner_folds":3,"development_test_size":0.2,"shuffle":true},
+  "ga":{"smoke":{"population_size":4,"generations":2,"crossover_rate":0.8,"mutation_rate":0.2,"elite_size":1,"tournament_size":2},"development":{"population_size":3,"generations":4,"unique_candidate_budget":9,"crossover_rate":0.8,"mutation_rate":0.2,"elite_size":1,"tournament_size":2},"official":{"population_size":20,"generations":15,"crossover_rate":0.8,"mutation_rate":0.2,"elite_size":2,"tournament_size":3}},
+  "early_stopping":{"enabled":true,"patience":4,"min_delta":0.001},"adaptive_mutation":{"enabled":false,"initial_rate":0.2,"min_rate":0.1,"max_rate":0.5,"diversity_threshold":0.5,"stagnation_generations":2},"duplicates":{"enabled":true,"max_resample_attempts":20},
+  "parallel":{"enabled":false,"n_jobs":1,"parallel_level":"checkpoint_safe_serial","limit_blas_threads":true},"cache":{"enabled":true,"chromosome_cache":true,"preprocessing_cache":true,"prediction_cache":true,"max_memory_mb":1024,"persistence":"hybrid"},"checkpoint":{"enabled":true,"directory":"results/v3/checkpoints","resume":true},
+  "threshold":{"grid_start":0.1,"grid_stop":0.9,"grid_step":0.01},"search_space":{"missing_threshold":[null,0.1,0.2,0.5,0.7],"use_missing_indicator":[false,true],"scaler":[null,"standard","robust"],"correlation_threshold":[null,0.9,0.95,0.99],"log10_C":[-4.0,3.0],"class_weight_fail":[1.0,20.0],"decision_threshold":[0.1,0.9]},
+  "fitness":{"primary_metric":"f2","lambda_feature":0.0,"invalid_fitness":-1.0},"model":{"type":"logistic_regression","penalty":"l2","solver":"liblinear","max_iter":2000,"tol":0.0001},"budget_protocols":["candidate"],"run_ablation":["A0"],"output_directory":"results/v3/rounds/round3-variant-p3g4-20261029"
+}

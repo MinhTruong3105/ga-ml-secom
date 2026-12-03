@@ -1,0 +1,8 @@
+{
+  "experiment_id": "v3-stage3-budget-confirmation-20261118",
+  "state": "completed",
+  "completed_snapshots": 30,
+  "target_snapshots": 30,
+  "completion_ratio": 1.0,
+  "resume_command": "python -m src.run_v3_budget_confirmation --config \"C:\\Users\\alienware\\GA-ML\\configs\\stage3_budget_confirmation_v3.json\""
+}

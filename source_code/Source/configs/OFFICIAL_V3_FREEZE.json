@@ -1,0 +1,36 @@
+{
+  "freeze_name": "v3.0-official-protocol",
+  "frozen_on": "2026-10-10",
+  "status": "frozen_after_development_quality_gate",
+  "source_manifest": "configs/OFFICIAL_V3_SOURCE_MANIFEST.json",
+  "source_manifest_sha256": "28a8d84892fb993ffce1578d1b060412342d83a2b426672070402f0dce89fa4b",
+  "official_config": "configs/official_v3.yaml",
+  "official_config_sha256": "9eb22127d04b6095e9055e49b6f729e87ea419d7bc537404fc2dc3465f37f137",
+  "development_config": "configs/development_v3.yaml",
+  "development_config_sha256": "55de45eb80bad0f30fc57187e4db47ca5f44c443ed94a9d1d316453c8fca2625",
+  "dataset": "data/processed/structurally_clean_data.csv",
+  "dataset_sha256": "5a1ec1485372eb1acf05cbfa40595a53dd3b2449b8df9c63e15c1f3cfc6582ea",
+  "requirements_sha256": "0398a491e2888eb7a90b5d4c85ee75b4a8084482913490d4b1c972fb883abc19",
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.17.1",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.9",
+    "threadpoolctl": "3.6.0",
+    "tabulate": "0.10.0"
+  },
+  "protocol": {
+    "outer": "StratifiedKFold(n_splits=5, shuffle=True)",
+    "inner": "StratifiedKFold(n_splits=3, shuffle=True)",
+    "seeds": [42, 43, 44, 45, 46],
+    "population_size": 20,
+    "generations": 15,
+    "primary_metric": "F2",
+    "comparison_budget": "equal unique candidates per seed and outer fold",
+    "methods": ["baseline", "ga_v3", "random_search"],
+    "outer_test_in_optimization": false
+  },
+  "change_policy": "Any change to dataset, config, search space, fitness, model, folds, seeds or dependency versions requires a new freeze name and invalidates direct comparison with this protocol."
+}

@@ -1,0 +1,14 @@
+{
+  "pipeline_version": "v2",
+  "same_inner_splits_verified": true,
+  "threshold_absent_from_model_fit_key": true,
+  "outer_test_used_during_optimization": false,
+  "budget_definitions": [
+    "chromosome_requests",
+    "unique_normalized_chromosomes",
+    "actual_model_fits",
+    "inner_fold_fits",
+    "wall_clock_time"
+  ],
+  "parallel_execution": "main_process_cache_owner_serial_until_B2_is_validated"
+}

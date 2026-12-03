@@ -1,0 +1,17 @@
+{
+  "pipeline_version": "v2",
+  "same_inner_splits_verified": true,
+  "threshold_absent_from_model_fit_key": true,
+  "outer_test_used_during_optimization": false,
+  "budget_definitions": [
+    "chromosome_requests",
+    "unique_normalized_chromosomes",
+    "actual_model_fits",
+    "inner_fold_fits",
+    "wall_clock_time"
+  ],
+  "parallel_execution": "chromosome_level_thread_pool_results_reordered_by_population_index",
+  "parallel_equivalence_test": "passed_n_jobs_1_vs_2",
+  "development_seeds_completed": 5,
+  "ablation_status": "not_run_measured_cost_excessive"
+}

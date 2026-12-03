@@ -1,0 +1,6 @@
+27/27 tests passed.
+Command: python -m unittest discover -s tests -v
+V1 tests: 13 passed.
+V2 tests: 14 passed, including cache/leakage, threshold reuse/tie-break, fold scoping, budget accounting, early stopping, duplicate control, adaptive mutation bounds, reproducibility, and n_jobs=1 vs n_jobs=2 equivalence.
+Smoke: passed on real SECOM data with seed 42, inner 2-fold, population 4, generations 2.
+Development: passed for seeds 42-46, inner 3-fold, population 8, generations 5; ablation disabled and explicitly marked not run.

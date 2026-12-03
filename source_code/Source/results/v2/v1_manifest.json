@@ -1,0 +1,81 @@
+{
+  "pipeline_version": "v1",
+  "created_for_v2_at": "2026-10-09T15:03:17.726848+00:00",
+  "dataset_path": "C:\\Users\\alienware\\GA-ML\\data\\processed\\structurally_clean_data.csv",
+  "dataset_sha256": "5a1ec1485372eb1acf05cbfa40595a53dd3b2449b8df9c63e15c1f3cfc6582ea",
+  "python_version": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit_learn": "1.8.0"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reported_runtime_minutes": 48.3,
+  "result_files": [
+    {
+      "path": "results\\baseline_outer_results.csv",
+      "size": 1366,
+      "sha256": "e544576bb2c224ccd3662040addf75d3b5d5693ad16a10f0bf378aea90613409"
+    },
+    {
+      "path": "results\\best_chromosomes.csv",
+      "size": 3049,
+      "sha256": "080a58169afacd49fb8fc1cf79a9f1bba8509dd5fb4121a17335959adddb97cb"
+    },
+    {
+      "path": "results\\cache_summary.csv",
+      "size": 525,
+      "sha256": "f07bff0806b8d8c78de637d0fee5337d1ffe4d1d0b5ce1a7af03f075f4a97bdf"
+    },
+    {
+      "path": "results\\chromosome_evaluations.csv",
+      "size": 83465,
+      "sha256": "7dcf81b8aba3974a75cb8f67b7423297d2d2187e524cb109c762374cff6f4f30"
+    },
+    {
+      "path": "results\\comparison_summary.csv",
+      "size": 1523,
+      "sha256": "96500a707603334d65b8a4ee2b629f494a098792c5e5a1498e7092a50576a45d"
+    },
+    {
+      "path": "results\\experiment_config.json",
+      "size": 1766,
+      "sha256": "eef576364d1b8f2f1e34443696132e7e23ba9c3589ff4d65d340e61b972ba0cd"
+    },
+    {
+      "path": "results\\feature_count_history.csv",
+      "size": 1486,
+      "sha256": "b546583598145c44f89bf7fc6f14880490aa76ec36019615dabb8c41d86f3314"
+    },
+    {
+      "path": "results\\FIRST_GA_REPORT.md",
+      "size": 4737,
+      "sha256": "53c2972b35b880f9b6de7eb224f078e0448da4b751f58f17f1da58889b20b008"
+    },
+    {
+      "path": "results\\ga_outer_results.csv",
+      "size": 1801,
+      "sha256": "2e614d20aef167733156d0689f3c144d8456c411b818b1847408fe830e7adb5a"
+    },
+    {
+      "path": "results\\generation_history.csv",
+      "size": 6731,
+      "sha256": "b784c952e17531a883f10bac56e95a72041336b7437749c98615bf17a1a130fe"
+    },
+    {
+      "path": "results\\random_search_outer_results.csv",
+      "size": 1859,
+      "sha256": "00b08df699b10372c0e424d4db80c1337fe7e0df53074589cc497494027aa53f"
+    },
+    {
+      "path": "results\\runtime_summary.csv",
+      "size": 1109,
+      "sha256": "32055ddc1f0d6cfdc6625fd0359497ded5f09fc84ace8881dac123f43da9ce01"
+    }
+  ]
+}

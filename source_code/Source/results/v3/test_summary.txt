@@ -1,0 +1,13 @@
+61/61 tests passed.
+Command: python -m unittest discover -s tests -v
+V1 tests: 13 passed.
+V2 tests: 14 passed.
+V3 tests: 34 passed.
+V3 coverage includes atomic GA and Random Search checkpoint/resume equivalence, interruption recovery, RNG restoration, exact candidate-budget extension without reevaluation, config/split mismatch rejection, checksum corruption, persistent key collision, LRU eviction, exact-key cross-ablation reuse, fixed model-fit accounting, merge validation, deterministic role/selection labels, effective duplicate-control disabling, model-aware cache identity, full threshold-curve persistence, winner-only zero-fit threshold replay, disk-quota fallback, storage preflight rejection, seed/fold cache partitioning, strict A0-A5/G0-G5 validation, fresh/resumed accounting separation, entrypoint-level official gate-contract blocking, preservation hashes, and report truthfulness.
+Smoke V3 r2: A0-A5 and G0-G5 completed on real SECOM, seed 42, inner 2-fold, population 4, generations 2.
+Historical official artifacts are invalidated by the measurement audit; no official research baseline is selected.
+Stage 1 clean smoke: 0 failed evaluations, 5 matched candidates per search method, 20 total inner fits, 96.81 MB cache under a 256 MB cap, and 486 persisted winner-only threshold rows.
+Stage 2 GA-mechanics screening: 12 variants, 3 seeds, successive-halving budgets 20->40->80, 0 failed evaluations; crossover_rate=0.90 selected for confirmation, while runtime remains excluded from speed claims because screening used shared exact-key cache reuse.
+Stage 3 budget confirmation: 30/30 snapshots, 5 seeds, matched GA/Random Search budgets 20->40->80, 0 failed evaluations; budget 40 selected for routine development and budget 80 for one-time final confirmation.
+Stage 4 final nested-CV confirmation: 15/15 snapshots, 10/10 checksummed search states, 5 outer folds, 2,400 logical inner fits, 0 failed evaluations; GA selected as the final project winner by the frozen ranking rule.
+Stage 5 post-hoc analysis: 10/10 final checkpoints validated, 4,701 outer predictions analyzed, 7 report figures generated, and 0 new model fits.

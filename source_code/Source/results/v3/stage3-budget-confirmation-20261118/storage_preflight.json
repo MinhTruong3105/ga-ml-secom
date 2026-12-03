@@ -1,0 +1,9 @@
+{
+  "path": "C:\\Users\\alienware\\GA-ML\\results\\v3\\stage3-budget-confirmation-20261118",
+  "total_disk_mb": 487159.5859375,
+  "free_disk_mb": 99170.46875,
+  "min_free_disk_mb": 1024.0,
+  "max_cache_disk_mb": 0.0,
+  "required_free_before_run_mb": 1024.0,
+  "passed": true
+}

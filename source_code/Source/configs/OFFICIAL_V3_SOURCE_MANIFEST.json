@@ -1,0 +1,252 @@
+{
+  "freeze_name": "v3.0-official-protocol",
+  "created_at_utc": "2026-10-10T15:49:44.585996+00:00",
+  "file_count": 49,
+  "files": [
+    {
+      "relative_path": "configs/development_v3.yaml",
+      "size_bytes": 2004,
+      "sha256": "55de45eb80bad0f30fc57187e4db47ca5f44c443ed94a9d1d316453c8fca2625"
+    },
+    {
+      "relative_path": "configs/official_v3.yaml",
+      "size_bytes": 2076,
+      "sha256": "9eb22127d04b6095e9055e49b6f729e87ea419d7bc537404fc2dc3465f37f137"
+    },
+    {
+      "relative_path": "requirements.txt",
+      "size_bytes": 118,
+      "sha256": "0398a491e2888eb7a90b5d4c85ee75b4a8084482913490d4b1c972fb883abc19"
+    },
+    {
+      "relative_path": "src/__init__.py",
+      "size_bytes": 30,
+      "sha256": "7013b35e6c2c489404d27bffa08fc9cefe2e0f19ac4ff0ee0dca1a3327123c0f"
+    },
+    {
+      "relative_path": "src/freeze_v3_protocol.py",
+      "size_bytes": 1382,
+      "sha256": "89a17463c00d558f895cba78950e032c7d64d177d647db28a50830248cb05d16"
+    },
+    {
+      "relative_path": "src/ga_ml/__init__.py",
+      "size_bytes": 93,
+      "sha256": "90e6ebc94cfd9e208a31a03249969656f75567b1eaba21e054ea25e39e3fd5f7"
+    },
+    {
+      "relative_path": "src/ga_ml/config.py",
+      "size_bytes": 2372,
+      "sha256": "4b99bf67efb83404c4820caeefbc1faa4bc23a73a202f5b8acfb9d83aa9cba64"
+    },
+    {
+      "relative_path": "src/ga_ml/data/__init__.py",
+      "size_bytes": 37,
+      "sha256": "b997d33f6caf04abf4102fc227698f944f5dc01e6e82f18b1f5eef228fd4f206"
+    },
+    {
+      "relative_path": "src/ga_ml/data/loader.py",
+      "size_bytes": 1694,
+      "sha256": "c130d82494814507123fff8591ab5797b7f6142578b61b9a304588992ba050f8"
+    },
+    {
+      "relative_path": "src/ga_ml/data/split.py",
+      "size_bytes": 899,
+      "sha256": "1ccca827b543265a8a627380e87200697c4894e3a4c2a971d22c61d05aaeb048"
+    },
+    {
+      "relative_path": "src/ga_ml/evaluation/__init__.py",
+      "size_bytes": 44,
+      "sha256": "126da238fddcb22c72c0ae0a0cc34f31f4a705a6ee075bc6bc5fc3187b5a64dc"
+    },
+    {
+      "relative_path": "src/ga_ml/evaluation/experiment.py",
+      "size_bytes": 22528,
+      "sha256": "24e29a556c961cffd6fab6510e280ac911cd1dffe0522428e0b704745a82fdbc"
+    },
+    {
+      "relative_path": "src/ga_ml/evaluation/metrics.py",
+      "size_bytes": 1342,
+      "sha256": "f7f58bc1d5b300153659df1ed630d53ba9fed53d9e6854a3aff54538f421691a"
+    },
+    {
+      "relative_path": "src/ga_ml/models/__init__.py",
+      "size_bytes": 23,
+      "sha256": "ec963a1141019de870f751cf38b8d88899b39dad1aa80d09370c8d3e07f06f32"
+    },
+    {
+      "relative_path": "src/ga_ml/models/logistic.py",
+      "size_bytes": 710,
+      "sha256": "a6e9cc41a6ee89930a89aa11cddfc5595bcd02f67510b3eeac425c42b4214503"
+    },
+    {
+      "relative_path": "src/ga_ml/optimization/__init__.py",
+      "size_bytes": 49,
+      "sha256": "8da29a8642b39339ec3d96ade053db35dffdca59a6c3c5e4e74d2ad8c1e3a6f3"
+    },
+    {
+      "relative_path": "src/ga_ml/optimization/chromosome.py",
+      "size_bytes": 5509,
+      "sha256": "a2d4bff1c37e29b3f0a72537b81772b9c57710ddd79528d972ca6dccd46ea74a"
+    },
+    {
+      "relative_path": "src/ga_ml/optimization/fitness.py",
+      "size_bytes": 6562,
+      "sha256": "eb28d207efa5b5f2223d770e90ecfa52410fab5cacee3857aa78574396bc833e"
+    },
+    {
+      "relative_path": "src/ga_ml/optimization/genetic_algorithm.py",
+      "size_bytes": 5903,
+      "sha256": "88d8b611ff06342e991d37b04de5207f9e018a738f4a33a6585578543b2e5d14"
+    },
+    {
+      "relative_path": "src/ga_ml/optimization/random_search.py",
+      "size_bytes": 1471,
+      "sha256": "3d374f70943bfadf62474a1dca8e93e022ce4f2ce341228c0a92fa0e120414e9"
+    },
+    {
+      "relative_path": "src/ga_ml/preprocessing/__init__.py",
+      "size_bytes": 47,
+      "sha256": "28713a8cfd3d93aac069565e1b32abe5d50824528ada6b61fd5ab431695a7e7b"
+    },
+    {
+      "relative_path": "src/ga_ml/preprocessing/correlation_filter.py",
+      "size_bytes": 1962,
+      "sha256": "1e47c1634f83d007c37b706c60a58f0d594eb23b3249a6e63e99b5005c8867fc"
+    },
+    {
+      "relative_path": "src/ga_ml/preprocessing/feature_processor.py",
+      "size_bytes": 2782,
+      "sha256": "137af03d9c4f0cae12cf58bd2668254fdb2fc8e9dad0bd630e19548ed5b2d80c"
+    },
+    {
+      "relative_path": "src/ga_ml/preprocessing/missing_filter.py",
+      "size_bytes": 1941,
+      "sha256": "c7969374d778424a602f02b0bb75ab3542d9b7fc95834edb8f43fd137a2652f5"
+    },
+    {
+      "relative_path": "src/ga_ml/preprocessing/pipeline_builder.py",
+      "size_bytes": 2929,
+      "sha256": "3a917817787b973c735f2d73d7dcc84d1032d8249235b1ca1a34a18d7da8c5ed"
+    },
+    {
+      "relative_path": "src/ga_ml/tracking/__init__.py",
+      "size_bytes": 33,
+      "sha256": "cceabb6197abc296c3234bcebdc886d4aa9ddd00a2781126a6a4d63e0f1f6ae2"
+    },
+    {
+      "relative_path": "src/ga_ml/tracking/experiment_logger.py",
+      "size_bytes": 944,
+      "sha256": "e8aaa3e3c516022cc63bf49e5c8bda51f7d247263f71ba485d2054a2f4cf659b"
+    },
+    {
+      "relative_path": "src/ga_ml/v2_engine.py",
+      "size_bytes": 15210,
+      "sha256": "a9ed4ceb33a76c65150106bbe2e255298f9ac66ae57ffa7ab19054a49eb9717c"
+    },
+    {
+      "relative_path": "src/ga_ml/v2_experiment.py",
+      "size_bytes": 20949,
+      "sha256": "8d311eca827a47c2bd7d74a6f147b55d3e5bfd575d6beb16b1820fe97a6491f5"
+    },
+    {
+      "relative_path": "src/ga_ml/v2_search.py",
+      "size_bytes": 7499,
+      "sha256": "d6c29dac9e3fbc77eb23f4f18a071c7dea9a23735704dcfddc8559f3c90db900"
+    },
+    {
+      "relative_path": "src/ga_ml/v3_cache.py",
+      "size_bytes": 6987,
+      "sha256": "3bb50408259ad6195f6e98459de40fbae7a3f5b89ee832dd38e3d43b8c204ff5"
+    },
+    {
+      "relative_path": "src/ga_ml/v3_checkpoint.py",
+      "size_bytes": 5250,
+      "sha256": "425b22d2e7592c4dab14ddd67d7c36ee8562bdfbaaa799582ad48b5e1a7044d6"
+    },
+    {
+      "relative_path": "src/ga_ml/v3_experiment.py",
+      "size_bytes": 38993,
+      "sha256": "e7454dd179035a1d64ba33d3437f05924a7998794a688f0ff51d6ba11c8ae482"
+    },
+    {
+      "relative_path": "src/ga_ml/v3_protocol.py",
+      "size_bytes": 8740,
+      "sha256": "3131d75b1128ce2597ce0f641de9eaaa279becfa625f6505ac78e1254a85f1c0"
+    },
+    {
+      "relative_path": "src/ga_ml/v3_search.py",
+      "size_bytes": 13681,
+      "sha256": "c7d07b345022cba743fb7cac5e9f1f7d18e501fefa62d01e30c855fd0259e7c8"
+    },
+    {
+      "relative_path": "src/rebuild_results_report.py",
+      "size_bytes": 2485,
+      "sha256": "5a2b6fc42ee84a101ad83003b50c0789144d6e0d7e5017a5481b2b49749cf602"
+    },
+    {
+      "relative_path": "src/run_eda.py",
+      "size_bytes": 80896,
+      "sha256": "144aa20b9ebbef45722c30c9d6e8df0c4abd3e511166ecddf49dc5c6ca3a04b7"
+    },
+    {
+      "relative_path": "src/run_experiment.py",
+      "size_bytes": 644,
+      "sha256": "f1b08eb6a81e8eac7761ee4756ead1c6ced60b0ca7a7cc25e6599d7e2dbbd7ea"
+    },
+    {
+      "relative_path": "src/run_experiment_v2.py",
+      "size_bytes": 449,
+      "sha256": "efdb30f4b51328dceac787ea3f823ffb475fd93315ce9616398cec2b3d1dc1be"
+    },
+    {
+      "relative_path": "src/run_experiment_v3.py",
+      "size_bytes": 508,
+      "sha256": "0c7d8bc5da940faeff025655a6c34f448763050648860014435595f0651f4347"
+    },
+    {
+      "relative_path": "src/run_v2_benchmark.py",
+      "size_bytes": 2977,
+      "sha256": "7d5f8e2a2f045a22b5547800b4935f89bcfa29ce0e9337274882e37bcb993be1"
+    },
+    {
+      "relative_path": "src/run_v3_benchmark.py",
+      "size_bytes": 3009,
+      "sha256": "4fa0344b3f6df00b8bdec5b80e6dccbc3600fff2426fa5e6802ec72e0d1be461"
+    },
+    {
+      "relative_path": "tests/__init__.py",
+      "size_bytes": 28,
+      "sha256": "2acef09801c0af54a2f20b390cf03b631c995901c07ab66b132d71ae32ae14c1"
+    },
+    {
+      "relative_path": "tests/test_chromosome.py",
+      "size_bytes": 1586,
+      "sha256": "d10796aa237b7fd89a0a668c93e95968ef85881506eaf14526628d12db264715"
+    },
+    {
+      "relative_path": "tests/test_data_and_smoke.py",
+      "size_bytes": 4505,
+      "sha256": "79757cf425bb1cfd3ef8818ab90deeaf531736944f08bf73ee1e83b95ffdefa9"
+    },
+    {
+      "relative_path": "tests/test_optimization.py",
+      "size_bytes": 4423,
+      "sha256": "f31dde9847bbf98c265f50186bc937054a482789c17793b290d8fd162e2dbb1c"
+    },
+    {
+      "relative_path": "tests/test_preprocessing.py",
+      "size_bytes": 3112,
+      "sha256": "988777838f1b98f4341aa09f747f854595180eff3aa23caa2382af0c3ee0d9cd"
+    },
+    {
+      "relative_path": "tests/test_v2.py",
+      "size_bytes": 5847,
+      "sha256": "29dd6fb65916069f778a67557c5e789641bef01e193755acbc07853ec128a044"
+    },
+    {
+      "relative_path": "tests/test_v3.py",
+      "size_bytes": 12069,
+      "sha256": "83b42938bcf60270b14e29f586e85ea150dd7f0af0aa186d86eb16f30b19568b"
+    }
+  ]
+}

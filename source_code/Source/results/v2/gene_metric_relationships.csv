@@ -1,0 +1,6 @@
+﻿gene,metric,pearson_correlation,note
+decision_threshold,mean_precision,0.4733572313749081,association_only_not_causal
+decision_threshold,mean_recall,-0.5383125151000147,association_only_not_causal
+class_weight_fail,mean_recall,0.06385042869880754,association_only_not_causal
+mean_feature_count,mean_f2,0.015327217788735872,association_only_not_causal
+mean_feature_count,evaluation_seconds,-0.08005655028459711,association_only_not_causal

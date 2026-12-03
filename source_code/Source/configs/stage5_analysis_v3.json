@@ -1,0 +1,7 @@
+{
+  "experiment_id": "v3-stage5-analysis-20261119",
+  "stage3_directory": "results/v3/stage3-budget-confirmation-20261118",
+  "stage4_directory": "results/v3/stage4-final-confirmation-20261119",
+  "checkpoint_directory": "results/v3/checkpoints/stage4-final-confirmation-20261119",
+  "output_directory": "results/v3/stage5-analysis-20261119"
+}

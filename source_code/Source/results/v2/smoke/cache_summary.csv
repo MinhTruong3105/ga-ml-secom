@@ -1,0 +1,5 @@
+﻿run,run_seed,seed,outer_fold,mode,dataset_fold_identity,inner_split_hash,outer_train_samples,outer_test_samples,method,chromosome_requests,unique_normalized_chromosomes,unique_preprocessing_configurations,unique_model_fit_configurations,actual_model_fits,inner_fold_fits,fitness_cache_hits,preprocessing_cache_hits,prediction_cache_hits,estimated_fits_avoided
+1,42,42,0,smoke,648d2b0945230c64b8cf,dd1b01f7e207fa17569bb526234a895f68dcf586eccf9b24ef958a4664e44e5a,1253,314,ga_v1_compatible,8,7,14,14,14,14,1,0,0,0
+1,42,42,0,smoke,648d2b0945230c64b8cf,dd1b01f7e207fa17569bb526234a895f68dcf586eccf9b24ef958a4664e44e5a,1253,314,ga_v2a,8,6,8,12,12,12,2,4,0,0
+1,42,42,0,smoke,648d2b0945230c64b8cf,dd1b01f7e207fa17569bb526234a895f68dcf586eccf9b24ef958a4664e44e5a,1253,314,ga_v2b,8,6,8,12,12,12,2,4,0,0
+1,42,42,0,smoke,648d2b0945230c64b8cf,dd1b01f7e207fa17569bb526234a895f68dcf586eccf9b24ef958a4664e44e5a,1253,314,random_search,6,6,12,12,12,12,0,0,0,0

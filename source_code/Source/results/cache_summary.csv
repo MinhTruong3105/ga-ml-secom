@@ -1,0 +1,7 @@
+﻿run,seed,outer_fold,mode,outer_train_samples,outer_test_samples,method,total_chromosome_requests,cache_hits,cache_misses_actual_pipeline_evaluations,cache_hit_ratio,actual_inner_pipeline_fit_attempts
+1,42,0,development,1253,314,ga,40,12,28,0.3,84
+1,42,0,development,1253,314,random_search,28,0,28,0.0,84
+2,43,0,development,1253,314,ga,40,14,26,0.35,78
+2,43,0,development,1253,314,random_search,26,0,26,0.0,78
+3,44,0,development,1253,314,ga,40,11,29,0.275,87
+3,44,0,development,1253,314,random_search,29,0,29,0.0,87

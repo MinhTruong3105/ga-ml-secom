@@ -1,0 +1,16 @@
+{
+  "state": "frozen",
+  "gates": {
+    "stage2_pass": true,
+    "stage2_mechanics": true,
+    "stage3_pass": true,
+    "stage3_budget": true,
+    "frozen_crossover": true
+  },
+  "stage2_decision_sha256": "330b0d79b258112cf212529ba295f532537a93c3f6b1b27779fc9666e004db4d",
+  "stage3_decision_sha256": "fb4200896f3c90e5b87cdf843b6cf52548ea65289413a381895bb16c8014eaf1",
+  "stage3_budget_decision_sha256": "5d92e33ad68d9f57c7716676e3bc9928c794f8f225382613def2ff26094aed00",
+  "config_sha256": "884d2c1984a796dc09ad2b6142cf89fec121b9a7862f693da38d6b4b77cd3c6f",
+  "dataset_sha256": "5a1ec1485372eb1acf05cbfa40595a53dd3b2449b8df9c63e15c1f3cfc6582ea",
+  "claim_scope": "final_project_nested_cv_confirmation_not_external_validation"
+}

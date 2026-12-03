@@ -1,0 +1,24 @@
+{
+  "experiment_id": "v3-stage3-budget-confirmation-20261118",
+  "state": "completed",
+  "stage3_pass": true,
+  "snapshots": 30,
+  "failed_evaluations": 0,
+  "budgets": [
+    20,
+    40,
+    80
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "runtime_scope": "private_cache_checkpoint_resilient_candidate_compute",
+  "speed_claim": "candidate_compute_only_not_parallel_end_to_end_wall_clock",
+  "max_workers": 3,
+  "development_budget": 40,
+  "confirmation_budget": 80
+}

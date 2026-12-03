@@ -1,0 +1,17 @@
+{
+  "experiment_id": "v3-stage4-final-confirmation-20261119",
+  "state": "completed",
+  "stage4_pass": true,
+  "winner": "ga_v3",
+  "final_label": "final_project_nested_cv_winner",
+  "contexts": 5,
+  "failed_evaluations": 0,
+  "candidate_budget": 80,
+  "interpretation": "GA mean F2 is +0.0235 versus matched Random Search and wins 3/5 outer folds. The paired bootstrap interval [-0.0085, +0.0556] includes zero, so this is a project-ranking result rather than a conclusive significance claim. Selection follows the frozen lexicographic rule: F2, PR-AUC, precision, fewer FP, then lower F2 variability.",
+  "ga_wins_vs_random": 3,
+  "paired_contexts": 5,
+  "paired_f2_ci_low": -0.008494629915069007,
+  "paired_f2_ci_high": 0.055581043543523764,
+  "claim_scope": "nested_cv_same_dataset_not_external_validation",
+  "speed_claim": "candidate_compute_only_not_parallel_end_to_end_wall_clock"
+}

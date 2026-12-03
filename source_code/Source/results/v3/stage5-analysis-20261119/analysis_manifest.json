@@ -1,0 +1,12 @@
+{
+  "state": "completed",
+  "stage5_pass": true,
+  "new_model_fits": 0,
+  "source_stage4_pass": true,
+  "checkpoint_states_valid": 10,
+  "figures": 10,
+  "diagram_svg_files": 3,
+  "outer_predictions_analyzed": 4701,
+  "threshold_curve_rows_available": 3240,
+  "claim_scope": "post_hoc_analysis_only_no_model_selection"
+}

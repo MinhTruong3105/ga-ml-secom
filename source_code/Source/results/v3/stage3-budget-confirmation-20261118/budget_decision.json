@@ -1,0 +1,13 @@
+{
+  "primary_metric": "f2",
+  "development_budget": 40,
+  "confirmation_budget": 80,
+  "development_rule": "smallest budget retaining at least 95% of the best GA mean F2",
+  "confirmation_rule": "smallest budget where GA beats matched Random Search on F2 in every confirmation seed; otherwise highest mean GA F2",
+  "ga_f2_wins_at_confirmation": 5,
+  "confirmation_contexts": 5,
+  "mean_ga_minus_random_f2": 0.0314819046750582,
+  "mean_ga_minus_random_pr_auc": -0.002117697328899398,
+  "claim_scope": "five-seed development confirmation; not an official significance claim",
+  "runtime_scope": "private-cache candidate compute; parallel end-to-end wall clock excluded"
+}

@@ -1,0 +1,114 @@
+{
+  "pipeline_version": "v3",
+  "cache_schema_version": 8,
+  "experiment_id": "v3-stage4-final-confirmation-20261119",
+  "dataset_path": "C:\\Users\\alienware\\GA-ML\\data\\processed\\structurally_clean_data.csv",
+  "target_column": "label",
+  "excluded_columns": [
+    "sample_id",
+    "timestamp"
+  ],
+  "stage2_decision_path": "C:\\Users\\alienware\\GA-ML\\results\\v3\\stage2-mechanics-screening-20261118\\promotion_decisions.json",
+  "stage3_decision_path": "C:\\Users\\alienware\\GA-ML\\results\\v3\\stage3-budget-confirmation-20261118\\decision.json",
+  "stage3_budget_decision_path": "C:\\Users\\alienware\\GA-ML\\results\\v3\\stage3-budget-confirmation-20261118\\budget_decision.json",
+  "output_directory": "C:\\Users\\alienware\\GA-ML\\results\\v3\\stage4-final-confirmation-20261119",
+  "checkpoint_directory": "C:\\Users\\alienware\\GA-ML\\results\\v3\\checkpoints\\stage4-final-confirmation-20261119",
+  "outer_seed": 2026,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "max_workers": 3,
+  "search_methods": [
+    "ga_v3",
+    "random_search"
+  ],
+  "candidate_budget": 80,
+  "max_generations": 30,
+  "ga_mechanics": {
+    "population_size": 8,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.2,
+    "elite_size": 1,
+    "tournament_size": 2
+  },
+  "early_stopping": {
+    "enabled": false,
+    "patience": 4,
+    "min_delta": 0.001
+  },
+  "adaptive_mutation": {
+    "enabled": false,
+    "initial_rate": 0.2,
+    "min_rate": 0.1,
+    "max_rate": 0.5,
+    "diversity_threshold": 0.5,
+    "stagnation_generations": 2
+  },
+  "duplicates": {
+    "enabled": true,
+    "max_resample_attempts": 20
+  },
+  "cache": {
+    "enabled": true,
+    "chromosome_cache": true,
+    "preprocessing_cache": true,
+    "prediction_cache": true,
+    "max_memory_mb": 192,
+    "max_disk_mb": 0,
+    "min_free_disk_mb": 1024,
+    "persistence": "memory"
+  },
+  "threshold": {
+    "grid_start": 0.1,
+    "grid_stop": 0.9,
+    "grid_step": 0.01,
+    "curve_persistence": "winner"
+  },
+  "search_space": {
+    "missing_threshold": [
+      null,
+      0.1,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "use_missing_indicator": [
+      false,
+      true
+    ],
+    "scaler": [
+      null,
+      "standard",
+      "robust"
+    ],
+    "correlation_threshold": [
+      null,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "log10_C": [
+      -4.0,
+      3.0
+    ],
+    "class_weight_fail": [
+      1.0,
+      20.0
+    ],
+    "decision_threshold": [
+      0.1,
+      0.9
+    ]
+  },
+  "fitness": {
+    "primary_metric": "f2",
+    "lambda_feature": 0.0,
+    "invalid_fitness": -1.0
+  },
+  "model": {
+    "type": "logistic_regression",
+    "penalty": "l2",
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "tol": 0.0001
+  }
+}

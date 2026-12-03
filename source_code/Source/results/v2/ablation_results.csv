@@ -1,0 +1,2 @@
+ablation,status,reason
+A0-A5,not_run_in_development,"Measured smoke ablation exceeded 20 minutes; checkpoint/resume and shared cross-ablation cache are required before five-seed execution"

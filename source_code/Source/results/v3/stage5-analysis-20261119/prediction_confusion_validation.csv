@@ -1,0 +1,16 @@
+﻿outer_fold,method,tn,fp,fn,tp
+0,baseline,280,13,17,4
+0,ga_v3,174,119,6,15
+0,random_search,163,130,6,15
+1,baseline,278,15,17,4
+1,ga_v3,201,92,9,12
+1,random_search,161,132,6,15
+2,baseline,271,22,18,2
+2,ga_v3,184,109,10,10
+2,random_search,167,126,8,12
+3,baseline,273,19,16,5
+3,ga_v3,135,157,2,19
+3,random_search,200,92,10,11
+4,baseline,270,22,15,6
+4,ga_v3,231,61,11,10
+4,random_search,232,60,13,8
